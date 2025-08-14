@@ -1,0 +1,10 @@
+body{
+    background-color: yellowgreen;
+}
+.box{
+    width:100px;
+    height: 100px;
+    background-color: yellow;
+    margin: 2px solid black;
+
+}

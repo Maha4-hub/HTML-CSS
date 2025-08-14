@@ -1,0 +1,59 @@
+/*section{
+    display: flex;
+    flex-grow:0;   
+   
+}
+article{
+    background-color:brown;
+    border: 2px solid black;
+    width: 200px;
+    height: 500px;
+    margin: 30px;
+    padding: 30px;
+}*/
+
+
+
+/*section{
+    display: flex;
+    flex: shrink 1;;   
+}
+article{
+    background-color:brown;
+    border: 2px solid black;
+    width: 200px;
+    height: 500px;
+    margin: 30px;
+    padding: 30px;
+}*/
+
+
+
+/*section{
+    display: flex;
+    flex-basis: 200px;
+}
+article{
+    background-color:brown;
+    border: 2px solid black;
+    width: 200px;
+    height: 500px;
+    margin: 30px;
+    padding: 30px;
+}*/
+
+
+
+section{
+    display: flex;
+    flex: 2 2 300px; /* Using FLEX is short - INSTEAD OF flow,shrink,basis separetly*/
+    
+}
+article{
+    background-color:brown;
+    border: 2px solid black;
+    width: 200px;
+    height: 500px;
+    margin: 30px;
+    padding: 30px;
+}

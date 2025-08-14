@@ -1,0 +1,93 @@
+/*section{
+    display: flex;
+}
+article{
+    background-color:blueviolet;
+    border: 2px solid black;
+    width: 400px;
+    height: 800px;
+}*/
+
+
+/*section{
+    display: flex;
+}
+article{
+    background-color:blueviolet;
+    border: 2px solid black;
+    width: 400px;
+    height: 800px;
+    margin: 20px;
+    padding: 20px;
+}*/
+
+/*section{
+    display: flex;
+    flex-wrap: wrap;
+}
+article{
+    background-color:blueviolet;
+    border: 2px solid black;
+    margin: 20px;
+    padding: 20px;
+    width: 400px;
+    height: 800px;
+}*/
+
+
+/*section{
+    display: flex;
+    flex-wrap: wrap-reverse;
+}
+article{
+    background-color:blueviolet;
+    border: 2px solid black;
+    margin: 20px;
+    padding: 20px;
+    width: 400px;
+    height: 800px;
+}*/
+
+
+/*section{
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+}
+article{
+    background-color:blueviolet;
+    border: 2px solid black;
+    margin: 20px;
+    padding: 20px;
+    width: 400px;
+    height: 800px;
+}*/
+
+/* USING FLEX-FLOW is short - INSTEAD OF FLEX DIRECTION AND FLEX WRAP
+section{
+    display: flex;
+    flex-flow: row wrap;
+}
+article{
+    background-color:  blueviolet;
+    border: 2px solid black;
+    width:400px;
+    height: 800px;
+    margin: 20px;
+    padding:20px;
+}*/
+
+section{
+    display: flex;
+    flex-flow: column wrap;
+}
+article{
+    background-color:  blueviolet;
+    border: 2px solid black;
+    width:400px;
+    height: 800px;
+    margin: 20px;
+    padding:20px;
+}
+
+

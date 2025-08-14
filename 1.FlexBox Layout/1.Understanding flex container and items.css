@@ -1,0 +1,17 @@
+/*parent*/
+section{
+    display: flex;
+    /*flex-direction: column;*/
+    /*flex-direction: column-reverse;*/
+    /*flex-direction: row-reverse;*/   
+}
+
+/*Child*/
+article{
+    background-color: aqua;
+    border: 1px solid red;
+    margin:20px;
+    padding:20px;
+   /* width: 300px;
+    height: 700px*/
+}

@@ -1,0 +1,42 @@
+.container{
+    width: 1000px;
+    height: 600px;
+    background-color:aquamarine;
+    border: 2px solid black;
+}
+.box{
+    background-color: rgb(240, 8, 8);
+    width: 200px;
+    height: 200px;
+    border: 3px solid black;
+    margin: 20px;
+    position: relative;
+    top:0px;
+    left:0px;
+    border-radius: 50px;
+    animation: bottomMovement 5s linear 2s 2 alternate forwards;
+  }
+  @keyframes bottomMovement{
+    0%{
+        top: 0px;
+        left: 0px;
+    }
+    25%{
+        top:0px;
+        left: 700px;
+        background-color: yellow;
+    }
+    50%{
+        top:400px;
+        left:700px;
+        background-color: blueviolet;
+
+    }
+    100%{
+        top:400px;
+        left:0px;
+        background-color: yellowgreen;
+
+    }
+    
+  }

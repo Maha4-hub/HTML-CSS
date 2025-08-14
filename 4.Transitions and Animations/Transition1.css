@@ -1,0 +1,17 @@
+
+.box{
+    width: 500px;
+    height: 400px;
+    background-color: red;
+    border: 3px solid black;
+    transition-property: all;/*all means include width,height,background-color*/
+    transition-duration: 3s;/*time duration 3s*/
+    transition-delay: 1s;/*will start after 1s*/
+}
+/*run faster if we want gradually increasing then use transition property*/
+.box:hover{
+    width: 600px;
+    height: 500px;
+    background-color: aquamarine;
+ }
+

@@ -1,0 +1,31 @@
+body{
+    background-color: violet;
+}
+.box{
+    width:100px;
+    height: 100px;
+    background-color: azure;
+    margin: 20px;
+}
+@media (max-width: 600px){
+    .container{
+        display: flex;
+    }
+}
+@media (min-width: 350px){
+    body{
+        background-color:blue;
+    }
+    
+}
+@media (min-width: 350px){
+    .box{
+        background-color: aqua;
+    }
+}
+@media (width >350px) and (width<600px){
+    .container{
+        background-color: rgb(224, 130, 8);
+    }
+
+}
